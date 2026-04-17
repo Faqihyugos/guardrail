@@ -1,0 +1,17 @@
+{
+  "Results": [
+    {
+      "Target": "go.mod",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-1000",
+          "PkgName": "openssl",
+          "InstalledVersion": "1.0.2",
+          "FixedVersion": "3.0.0",
+          "Severity": "HIGH",
+          "Title": "openssl high vulnerability"
+        }
+      ]
+    }
+  ]
+}

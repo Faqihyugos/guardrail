@@ -1,0 +1,34 @@
+{
+  "commands": {
+    "trivy": {
+      "stderr": "trivy adapter fixture failure",
+      "exit_code": 3
+    },
+    "trivy-timeout": {
+      "output_file": "trivy.json",
+      "sleep_ms": 1200,
+      "exit_code": 0
+    },
+    "gitleaks": {
+      "output_file": "gitleaks.json",
+      "exit_code": 0
+    },
+    "gitleaks-timeout": {
+      "output_file": "gitleaks.json",
+      "sleep_ms": 1200,
+      "exit_code": 0
+    },
+    "ss": {
+      "output_file": "ss.txt",
+      "exit_code": 0
+    },
+    "ufw": {
+      "stderr": "ufw: command not found",
+      "exit_code": 127
+    },
+    "docker": {
+      "output_file": "docker.txt",
+      "exit_code": 0
+    }
+  }
+}

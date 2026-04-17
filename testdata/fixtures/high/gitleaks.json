@@ -1,0 +1,8 @@
+[
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Generic API Key",
+    "File": "app.env",
+    "Secret": "AKIA****"
+  }
+]

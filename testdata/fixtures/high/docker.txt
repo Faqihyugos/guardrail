@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE          COMMAND                  CREATED         STATUS         PORTS     NAMES
+abc123         nginx:latest   "nginx -g 'daemon of…"   2 hours ago     Up 2 hours               web-1

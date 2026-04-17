@@ -1,0 +1,17 @@
+{
+  "Results": [
+    {
+      "Target": "go.sum",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-9999",
+          "PkgName": "glibc",
+          "InstalledVersion": "2.28",
+          "FixedVersion": "2.39",
+          "Severity": "CRITICAL",
+          "Title": "glibc critical vulnerability"
+        }
+      ]
+    }
+  ]
+}

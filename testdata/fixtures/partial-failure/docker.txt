@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE     COMMAND         CREATED         STATUS         PORTS     NAMES
+def456         redis:7   "redis-server"  10 minutes ago  Up 10 minutes            cache-1

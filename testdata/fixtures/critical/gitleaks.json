@@ -1,0 +1,8 @@
+[
+  {
+    "RuleID": "github-pat",
+    "Description": "GitHub personal access token",
+    "File": "deploy.sh",
+    "Secret": "ghp_****"
+  }
+]

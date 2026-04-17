@@ -1,0 +1,24 @@
+{
+  "commands": {
+    "trivy": {
+      "output_file": "trivy.json",
+      "exit_code": 0
+    },
+    "gitleaks": {
+      "output_file": "gitleaks.json",
+      "exit_code": 0
+    },
+    "ss": {
+      "output_file": "ss.txt",
+      "exit_code": 0
+    },
+    "ufw": {
+      "output_file": "ufw.txt",
+      "exit_code": 0
+    },
+    "docker": {
+      "output_file": "docker.txt",
+      "exit_code": 0
+    }
+  }
+}
